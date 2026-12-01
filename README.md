@@ -7,16 +7,16 @@
 ---
 
 ## le Projet en résumé
-ER Manager est une application web créée sur mesure pour **Elite Runners**, une communauté d'athlètes. 
-Avant ce projet, les inscriptions et le suivi des membres se faisaient manuellement via des formulaires. J'ai développé cette plateforme pour automatiser tout le processus, de l'inscription du coureur jusqu'à la gestion des profils par l'équipe de direction.
+ER Manager est une application web créée sur mesure pour **Elite Runners**, une communauté de sportif. 
+Avant ce projet, les inscriptions et le suivi des membres se faisaient manuellement via des formulaires. J'ai développé cette plateforme pour automatiser tout le processus, de l'inscription du membre jusqu'à la gestion des profils par l'équipe de direction.
 
 ## Le problème résolu
-* **Pour les coureurs :** Offrir un portail simple et moderne pour mettre à jour leurs objectifs sportifs et leurs informations, sans avoir à mémoriser un énième mot de passe complexe (système de vérification par téléphone/email).
+* **Pour les membres :** Offrir un portail simple et moderne pour mettre à jour leurs objectifs sportifs et leurs informations, sans avoir à mémoriser un énième mot de passe complexe (système de vérification par téléphone/email).
 * **Pour la direction :** Centraliser toutes les données de manière sécurisée dans une vraie base de données, accessible via un tableau de bord privé, mettant fin aux fichiers Excel éparpillés.
 
 ## Fonctionnalités Clés
 1. **Importation intelligente :** L'application est capable d'aller chercher automatiquement les anciennes données d'un membre depuis Google Forms pour lui éviter de tout retaper.
-2. **Espace Membre sécurisé :** Les coureurs peuvent modifier leur profil sportif et confirmer leur présence pour la saison.
+2. **Espace Membre sécurisé :** Les membres peuvent modifier leur profil et confirmer leur présence pour la saison.
 3. **Tableau de Bord Administrateur :** Une zone restreinte (protégée par mot de passe) permettant à la direction de voir la liste des inscrits en temps réel.
 
 ## Ma boîte à outils (Technologies)
